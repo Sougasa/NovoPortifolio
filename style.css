@@ -1,0 +1,256 @@
+/* ============================ RESET ============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0f0f1d;
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ============================ CANVAS ============================ */
+#bgCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+/* ============================ NAVBAR ============================ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(17,17,39,0.85);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(6px);
+}
+
+.navbar .logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #00d4ff;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #00d4ff;
+}
+
+/* ============================ HERO ============================ */
+.hero {
+  padding: 6rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #00d4ff;
+}
+
+.hero-text p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #00d4ff;
+  transition: transform 0.3s;
+}
+
+.hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* ============================ SECTIONS ============================ */
+.section {
+  padding: 4rem 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.bg-light {
+  background: rgba(26,26,46,0.9);
+  border-radius: 15px;
+  margin: 2rem auto;
+  max-width: 1100px;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #00d4ff;
+  text-align: center;
+}
+
+/* ============================ EXPERIENCE ============================ */
+.experience-list {
+  list-style: none;
+  margin-top: 1rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.experience-list li {
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+  position: relative;
+  font-size: 1.1rem;
+}
+
+.experience-list li::before {
+  content: "•";
+  color: #00d4ff;
+  position: absolute;
+  left: 0;
+}
+
+/* ============================ PROJECTS ============================ */
+.projects-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-top: 2rem;
+}
+
+.project-card {
+  background: rgba(17,17,39,0.85);
+  padding: 1.5rem;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,212,255,0.3);
+}
+
+.project-card h3 {
+  margin-bottom: 0.5rem;
+  color: #00d4ff;
+}
+
+.project-card p {
+  font-size: 1rem;
+}
+
+/* ============================ CONTACT CARDS ============================ */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.contact-card {
+  background: rgba(17,17,39,0.85);
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,212,255,0.3);
+}
+
+.contact-card h3 {
+  color: #00d4ff;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.contact-card a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-card a:hover {
+  color: #00d4ff;
+  text-decoration: underline;
+}
+
+/* ============================ FOOTER ============================ */
+footer {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #888;
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================ RESPONSIVO ============================ */
+@media(max-width:768px){
+  .navbar ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 180px;
+    height: 180px;
+  }
+}
